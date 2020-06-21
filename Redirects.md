@@ -1,0 +1,1 @@
+[See Here](https://docs.netlify.com/routing/redirects/)
