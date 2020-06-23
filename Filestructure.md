@@ -1,4 +1,5 @@
 # file structure and asset locations  
+```
 root/ (HTML files for main pages)  
  ├─blog/  
  │  ├─i/ (Images used for blog, stored in directory with blog number)  
@@ -29,4 +30,5 @@ root/ (HTML files for main pages)
  ├─redirects (defines netlify redirects)  
  ├─startServer.bat (starts localhost server, requires browser-sync)  
  ├─*.html (main files for html)  
- └─robots.txt (rules for webcrawlers)  
+ └─robots.txt (rules for webcrawlers)
+```  
