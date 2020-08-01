@@ -1,3 +1,5 @@
+# THIS PAGE IS NO LONGER RELEVANT - OLD NETLIFY REDIRECTS INFO
+
 # Redirects and rewrites
 This page copied from [netlify docs](https://docs.netlify.com/routing/redirects/)
   
