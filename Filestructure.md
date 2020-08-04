@@ -1,4 +1,4 @@
-# file structure and asset locations  
+# file structure and asset locations  
 ```
 root/ (HTML files for main pages)  
  ├─blog/  
