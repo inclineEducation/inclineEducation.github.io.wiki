@@ -1,75 +1,53 @@
 # file structure and asset locations
 
 ```
-├───admin
-│   ├───api
-│   ├───blogcms
-│   └───components
+\ -> homepage and main webpage files
+├───admin -> inclineAdmin pages
+│   ├───api -> API calls
+│   ├───blogcms -> Blog content management code
+│   └───components -> inclineAdmin components
 ├───blog
 │   ├───i
-│   │   ├───1
-│   │   │   └───originals
-│   │   ├───10
-│   │   ├───2
-│   │   │   └───originals
-│   │   ├───3
-│   │   ├───4
-│   │   │   └───original
-│   │   ├───6
-│   │   ├───7
-│   │   ├───8
-│   │   └───9
+│   │   ├───1 -> assets for blog #1 (actually 0, because numbering was screwed up in ye early days of inclineBlog)
+│   │   ├───2 -> assets for blog #2 (actually 1, because numbering was screwed up in ye early days of inclineBlog)
+│   │   ├───3 -> assets for blog #3
+│   │   ├───4 -> assets for blog #4
+│   │   └───etc ...
 │   └───p
-│       └───css
-├───components
-├───css
-├───documents
-├───essentials
-├───events
-├───fonts
-│   ├───flaticon
-│   │   ├───font
-│   │   └───license
-│   ├───flaticon-1
-│   │   ├───font
-│   │   └───license
-│   ├───fontawesome
-│   │   ├───css
-│   │   └───fonts
-│   └───ionicons
-│       ├───css
-│       └───fonts
+│       └───css -> css and custom classes for blog pages
+├───components -> reused php and html components
+├───css -> main css
+├───documents -> documents for quick download and viewing
+├───essentials -> IEssentials (WIP)
+├───events -> Events pages
+├───fonts -> fonts... duh
 ├───images
-│   ├───advisors
-│   │   └───300_80
-│   ├───blog
-│   ├───brand_space
-│   ├───color
-│   ├───event
-│   │   └───vln11032020
-│   │       ├───10
-│   │       └───25
-│   ├───icons
-│   ├───misc
-│   │   ├───email
-│   │   └───memes
-│   ├───partners
-│   ├───people
-│   │   ├───300_80
-│   │   └───original
-│   └───team
-│       ├───300_80
-│       └───original
-├───js
-├───misc
-│   └───forms
-├───panels
-├───scss
-│   ├───mixins
-│   └───utilities
-├───src
-├───template
-├───tests
-├───updates
-└───vendor
+│   ├───advisors -> advisor images
+│   │   └───300_80 -> 300x300, 80% quality jpgs
+│   ├───blog -> old blog resources
+│   ├───brand_space -> brand space resources (logos, banners, etc)
+│   ├───color -> color, gradients, background resources
+│   ├───event -> pictures of events
+│   │   └───[event]
+│   │       └───[%downsize]
+│   ├───icons -> icons
+│   ├───misc -> other less website related assets
+│   │   ├───email -> email assets
+│   │   └───memes -> fun pictures of fun people
+│   ├───partners -> partner and sponsor logos and assets
+│   ├───people -> external (not team or advisor) people photos
+│   │   ├───300_80 -> 300x300, 80% quality jpgs
+│   │   └───original -> original quality (may be cropped) images
+│   └───team -> team photos
+│       ├───300_80 -> 300x300, 80% quality jpgs
+│       └───original -> original quality (may be cropped) images
+├───js -> main javascript files
+├───misc -> misc stuff that will not be linked to anywhere (variables and the like)
+│   └───forms -> any forms that are made... not likely to ever be made though
+├───panels -> panels page or something, to be expanded on
+├───scss -> main scss, not really useful anymore unless we start compiling scss
+├───src -> some stufffor backend magic and wizardry (nothing working yet) 
+├───tests -> tests
+├───updates -> react scripts
+└───vendor -> php libraries (composer)
 ```
